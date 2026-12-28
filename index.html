@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>tsmc 常用英文單字測驗練習</title>
+<meta name="claude:search" content="台積電常用英文 288 單字測驗練習。看中文選英文，作答後自動發音，可複習錯題與瀏覽單字表。進度以晶圓圖呈現。">
+<style>
+:root{box-sizing:border-box;--bg:#0d111b;--card:#1f283b;--ink:#f4f6fb;--mute:#bcc5d8;--line:#56617d;--accent:#c4232b;--ok:#4ade9f;--no:#ff8a7a;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark;font-size:112.5%}
+*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.1rem/1.6 "Noto Sans TC",system-ui,sans-serif}
+main{max-width:36rem;margin:auto;padding:1.25rem 1rem 3rem}
+h1{font-size:1.3rem;margin:0 0 1rem;border-bottom:3px solid var(--accent);padding-bottom:.5rem}
+button,select,input{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.6rem .9rem}
+button{cursor:pointer}
+button:focus-visible{outline:3px solid var(--accent)}
+.main{background:var(--accent);border-color:var(--accent);color:#fff}
+.row{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin:.75rem 0}
+.q{font-size:2.4rem;font-weight:700;text-align:center;margin:1.5rem 0 1rem}
+.q small{display:block;font-size:1.1rem;font-weight:400;color:var(--mute)}
+.opt{display:flex;gap:.6rem;margin:.75rem 0}
+.opt button:first-child{flex:1;text-align:left;font-size:1.5rem;padding:.9rem 1rem;border-width:2px}
+.opt .ok{border:3px solid var(--ok);color:var(--ok);font-weight:700}
+.opt .no{border:3px solid var(--no);color:var(--no)}
+#map{display:flex;flex-wrap:wrap;gap:2px;margin:1rem 0}
+#map i{width:9px;height:9px;background:var(--line)}
+#map i.ok{background:var(--ok)}#map i.no{background:var(--no)}#map i.now{background:var(--accent)}
+.item{display:flex;justify-content:space-between;align-items:center;gap:.5rem;border-bottom:1px solid var(--line);padding:.4rem 0}
+.item span{color:var(--mute);display:block;font-size:1rem}
+#search{width:100%}
+</style>
+</head>
+<body>
+<main>
+<h1>tsmc 常用英文單字測驗練習</h1>
+<div id="app"></div>
+</main>
+<script>
+const RAW=`ability,n,能力;abnormal,a,異常的;abort,v,中止;absence,n,缺席;acid,n,酸;active,a,主動的;actual,a,真實的;add,v,增加;adjust,v,調整;AI,n,人工智慧;air shower,n,潔淨通道;alarm,n,警報;alert,n,警報;align,v,對焦;annually,a,每年的;area,n,區域;attach,v,附上;audit,v,稽核、查核;automatic,a,自動的;automotive,adj,汽車的;available,a,可使用的;average,n,平均;backup,n,支援;bank,n/v,銀行、暫存;basic,a,基礎的;beam,n,光束;benchmark,n,標竿學習;bottle,n,瓶子;bottom,n,底部;broken,a,破掉的;cancel,v,取消;card,n,卡片;cart,n,手推車;cassette,n,晶片專用盒;center,n,中心;certify,v,證實、認證;change,v,更換;chart,n,圖表;check,v,檢查;chemical,n,化學、化學品;chip,n,晶片;choose,v,挑選;clean,v,清潔;clean chamber,n,潔淨室;clear,v,清除;collect,v,蒐集;color,n,顏色;comment,n,評論;company,n,公司;complete,v,完成;computer,n,電腦;concern,v,擔憂;confidential,a,機密的;confirm,v,確認;contamination,n,污染;continue,v,繼續;control,n,控制;copy,n,拷貝;count,v,計算;customer,n,客戶;cycle,n,週期;cycle time,n,生產週期;daily,a,每日的;data,n,資料;date,n,日期;decline,v,減少;defect,n,缺陷;delay,v,延遲;delete,v,刪除;diffusion,n,擴散製程;document,n,文件;dry,a,乾的;emergency,n,緊急情況;emergency stop,n,緊急停止;engineer,n,工程師;enhance,v,增進;enter,v,進入;environment,n,環境;equipment,n,設備;error,n,錯誤;etching,n,蝕刻製程;EUV / extreme ultraviolet,n,極紫外光;event,n,事件;execute,v,執行;exit,n,退出;fault,n,錯誤;find,v,發現;floor,n,地板;focus,n,焦點;follow,v,照做、跟隨;freeze,v,凍結;full,a,滿的;function,n,功能;gas,n,氣體;glass,n,玻璃、鏡片;gloves,n,手套;grade,n,等級;green,n,綠色;group,n,群組;handle,v,處理;hard-disk,n,硬盤;heavy,a,重的;helmet,n,安全帽;help,v,幫助;hold,v,暫停;hole,n,孔、洞;hot,a,熱的;impact,n,影響;improve,v,改善;inform,v,通知;information,n,資訊;inhibition,n,禁止禁用;input,n,輸入;inspect,v,檢查;inspection,n,檢驗;instruction,n,指令;internet,n,網際網路;interview,n,面試;issue,v/n,發行、議題;job,n,工作;keep,v,保持;keyboard,n,鍵盤;label,n,標籤;laboratory,n,實驗室;leader,n,組長;learn,v,學習;level,n,程度;lift,v,抬起、舉起;light,n,光;line,n,直線;link,n,連結;liquid,n,液體;list,n,清單;lithography,n,黃光／微影製程;load,v,上貨、裝載;loading,n,負荷;lobby,n,大廳;location,n,位置;lock,v,鎖住;log sheet,n,工作紀錄;lose,v,遺失;lot,n,批貨;machine,n,機器;maintain,v,維護;manual,a,手動的;manufacture,v,製造;mark,n,記號;mask,n,光罩、口罩;material,n,原料;measure,v,量測;mechanical,a,機械的;merge,v,合併;message,n,訊息;metal,n,金屬;miss-operation,n,錯誤動作;monitor,n,監視器、測機;monthly,a,每月的;more,a,更多的;move,v/n,移動、產出;new,a,新的;normal,a,正常的;note,n,註解;notice,n,通知;number,n,號碼;office,n,辦公室;off-line,a,離線的;on time,ph,準時;on-line,a,在線的;operation,n,操作;output,n,輸出;oven,n,烤箱;over time,ph,加班;page,n,頁數;paper,n,紙張;parameter,n,參數;part,n,零件;particle,n,微粒;pass,v,合格;password,n,密碼;perfect,a,完美的;personal,a,個人的;phase,n,階段;photo,n,相片;plan,n,計劃;plus,prep,加上;pod,n,晶片傳送盒;point,n,點;position,n,位置;positive,a,正向的;postpone,v,延期;power,n,力量;practice,v,練習;prepare,v,準備;press,v,按下;pressure,n,壓力;preview,n,預覽;price,n,價格;print,n,列印;priority,n,優先順序;process,n,過程、流程;product,n,產品;protect,v,保護;purge,v,清除;push,v,推進;quality,n,品質;quantity,n,數量;rate,n,比率;re-certify,v,重新認證;recipe,n,食譜、處方程式;record,n,記錄;recover,v,復機;release,v,釋放;remark,n,註記;remind,v,提醒;remove,v,移開;repair,v,修理;report,n,報告;reset,v,重設;rework,v,重做;route,n,路線;rule,n,規則;run,v,運轉、跑;run-card,n,流程卡;S.O.P / Standard Operating Procedures,n,標準作業程序;safe,a,安全的;same,a,相同的;save,v,儲存;scrap,n,報廢;scratch,v,刮傷;screen,n,螢幕;select,v,選擇;semiconductor,n,半導體;service,n,服務;sheet,n,表單;shift,n,班次;show,v,顯示;shuttle,n,接駁車;skip,v,跳過;sorter,n,排序機、分類機;source,n,來源;Spec. / specification,n,規格;speed,n,速度;split,n,分帳、分批;stage,n,站別、階段;standard,n,標準;standby,n,等待;start,n,啟動;station,n,站;status,n,狀況;step,n,步驟;stocker,n,儲存櫃;success,n,成功;super,a,超級的;super hot run,n,超級急件;supervisor,n,監督者;support,n,支援;switch,n,開關;system,n,系統;tag,n/v,標籤、標註;take leave,ph,請假;tape,n,膠帶;target,n,目標;technician,n,技術員;telephone,n,電話;temperature,n,溫度;thickness,n,厚度;thin film,n,薄膜製程;time,n,時間;title,n,標題;top,n,頂端;track,v,追蹤;training,n,訓練;trend,n,趨勢;tune,v,調整;turn rate,n,週轉率;unload,v,下貨、卸載;use,v,使用;username,n,使用者名稱;vendor,n,廠商;view,v,查看;wafer,n,晶圓;waiting,n,等待;warning,n,警告;weekly,adv,每週地;wet,a,濕的;window,n,視窗;yield,n,良率;zero,n,零`;
+const W=RAW.split(';').map(s=>{const[e,p,z]=s.split(',');return{e,p,z}});
+const app=document.getElementById('app');
+let wrong=new Set(),auto=true,Q=[],i=0,res=[],done=false;
+try{wrong=new Set(JSON.parse(localStorage.getItem('wrong')||'[]'))}catch(e){}
+const save=()=>{try{localStorage.setItem('wrong',JSON.stringify([...wrong]))}catch(e){}};
+function say(t){
+  if(!window.speechSynthesis)return;
+  speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(t.replace('S.O.P','S O P').replace('EUV','E U V').replace('/',','));
+  u.lang='en-US';u.rate=.85;speechSynthesis.speak(u);
+}
+const mix=a=>{a=[...a];for(let j=a.length-1;j>0;j--){const k=Math.random()*(j+1)|0;[a[j],a[k]]=[a[k],a[j]]}return a};
+const el=(tag,props,...kids)=>{const n=Object.assign(document.createElement(tag),props);n.append(...kids);return n};
+const btn=(t,f,c)=>el('button',{type:'button',textContent:t,onclick:f,className:c||''});
+function home(){
+  Q=[];
+  const count=el('select',{ariaLabel:'題數'});
+  [10,20,50,288].forEach(n=>count.add(new Option(n==288?'全部 288 題':n+' 題',n)));
+  const chk=el('input',{type:'checkbox',checked:auto,onchange:e=>auto=e.target.checked});
+  app.replaceChildren(
+    el('p',{textContent:'看中文，選出正確的英文單字。作答後會唸出正確答案。按數字鍵 1–4 作答；作答後按 1–4 聽該選項發音，按空白鍵或 Enter 到下一題。'}),
+    el('div',{className:'row'},count,btn('開始測驗',()=>start(mix(W).slice(0,+count.value)),'main')),
+    el('div',{className:'row'},el('label',{},chk,' 自動發音')),
+    el('div',{className:'row'},
+      btn(`複習錯題（${wrong.size}）`,()=>{const l=W.filter(w=>wrong.has(w.e));if(l.length)start(mix(l))}),
+      btn('瀏覽單字表',list)));
+}
+function start(l){Q=l;i=0;res=[];show()}
+function wafer(){return el('div',{id:'map',ariaHidden:'true'},...Q.map((_,k)=>el('i',{className:k<res.length?(res[k]?'ok':'no'):k==i?'now':''})))}
+function show(){
+  done=false;
+  const w=Q[i],parts=x=>x.z.split(/[、／]/);
+  const others=mix(W.filter(x=>!parts(x).some(z=>parts(w).includes(z))));
+  const pool=[...others.filter(x=>x.p==w.p),...others.filter(x=>x.p!=w.p)].slice(0,3);
+  const opts=mix([w,...pool]);
+  const next=btn(i+1<Q.length?'下一題':'看成績',()=>{i++;i<Q.length?show():end()},'main');
+  next.id='next';next.hidden=true;
+  const msg=el('p',{ariaLive:'polite'});
+  const rows=opts.map((o,k)=>{
+    const b=btn(`${k+1}. ${o.e}`,()=>{
+      if(done)return;done=true;
+      const ok=o===w;res.push(ok);
+      ok?wrong.delete(w.e):wrong.add(w.e);save();
+      rows.forEach((r,j)=>{const c=r.firstChild;if(opts[j]===w)c.className='ok';c.append(`　${opts[j].z}`)});
+      if(!ok)b.className='no';
+      msg.textContent=ok?'答對了':`答錯了，正確答案是 ${w.e}`;
+      app.querySelector('#map').replaceWith(wafer());
+      next.hidden=false;next.focus();
+      if(auto)say(w.e);
+    });
+    b.className='';
+    const s=btn('🔊',()=>say(o.e));s.ariaLabel='聽 '+o.e;
+    return el('div',{className:'opt'},b,s);
+  });
+  app.replaceChildren(
+    el('div',{className:'row'},el('span',{textContent:`第 ${i+1} / ${Q.length} 題`}),btn('回首頁',home)),
+    wafer(),
+    el('div',{className:'q'},w.z,el('small',{textContent:`(${w.p}.)`})),
+    ...rows,msg,el('div',{className:'row'},next));
+}
+const line=w=>{const s=btn('🔊',()=>say(w.e));s.ariaLabel='聽 '+w.e;return el('div',{className:'item'},el('div',{},w.e,el('span',{textContent:`(${w.p}.) ${w.z}`})),s)};
+function end(){
+  const n=res.filter(Boolean).length,bad=Q.filter((_,k)=>!res[k]);
+  app.replaceChildren(
+    el('div',{className:'q'},`良率 ${Math.round(n/Q.length*100)}%`,el('small',{textContent:`答對 ${n} / ${Q.length} 題`})),
+    wafer(),
+    el('div',{className:'row'},...(bad.length?[btn('重練這次的錯題',()=>start(mix(bad)),'main')]:[]),btn('回首頁',home)),
+    ...bad.map(line));
+  Q=[];
+}
+function list(){
+  const box=el('div',{}),find=el('input',{id:'search',placeholder:'搜尋英文或中文',ariaLabel:'搜尋單字'});
+  find.oninput=()=>{const q=find.value.toLowerCase();box.replaceChildren(...W.filter(w=>(w.e+w.z).toLowerCase().includes(q)).map(line))};
+  app.replaceChildren(el('div',{className:'row'},btn('回首頁',home)),find,box);
+  find.oninput();
+}
+document.addEventListener('keydown',e=>{
+  const k=(/^(?:Digit|Numpad)([1-4])$/.exec(e.code)||/^([1-4])$/.exec(e.key))?.[1];
+  if(!Q.length||e.ctrlKey||e.metaKey||e.altKey)return;
+  const go=e.key==='Enter'||e.key===' '||/^(Space|Enter|NumpadEnter)$/.test(e.code);
+  if(go&&done){e.preventDefault();if(!e.repeat)document.getElementById('next')?.click();return}
+  if(!k)return;
+  e.preventDefault();
+  const row=app.querySelectorAll('.opt')[k-1];
+  (done?row?.lastChild:row?.firstChild)?.click();
+});
+home();
+</script>
+</body>
+</html>
